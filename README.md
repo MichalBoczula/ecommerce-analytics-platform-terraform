@@ -13,3 +13,7 @@ terraform validate
 ```
 
 Pull requests and pushes to main run the same checks. Commit the provider lock when changing versions. Keep state, credentials and local variable files outside source control. The ADLS task will introduce resources and environment configuration for France Central.
+
+## Azure DEV design
+
+Review [TF-01](docs/sdd/features/azure-dev-foundation/feature.md) for the proposed first apply, storage access matrix, hosting contract, cost assumptions and acceptance tests. The current root remains validation only. Implementation and live provisioning are separate steps.
